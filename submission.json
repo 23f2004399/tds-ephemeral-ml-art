@@ -1,0 +1,17 @@
+{
+
+  "prompt": "A Japanese Edo-period ukiyo-e woodblock print. The composition features a solid, rigid traditional wooden temple structure on the right, representing an immutable machine learning model. Flowing through the doors of the temple and immediately dissolving into stylized mist and sea foam on the left is a river of paper scrolls with red ink seals, representing transient, un-stored data. Flat areas of unmodulated color, stark figure-ground contrast, and visible woodgrain texture. Muted palette of indigo blue, faded vermilion, and ochre. No photographic shading, no gradient blends, strict adherence to Edo-period compositional diagonals and sweeping line work.",
+
+  "model": "Gemini 3 Flash Image",
+
+  "concept": "Ephemeral Machine Learning / Privacy-Preserving AI",
+
+  "tradition_name": "Japanese Edo-period woodblock prints (Ukiyo-e)",
+
+  "tradition_period": "1603–1868",
+
+  "tradition_approach": "Used flat unmodulated colors, traditional line conventions for waves and clouds, and a strict indigo/ochre palette. The AI model is solid architecture, while data is represented using traditional ukiyo-e water and mist conventions to show transience and deletion.",
+
+  "publish_email": true
+
+}
